@@ -5,7 +5,7 @@
 ベースカラー　白
 
 メインカラー
-.mdl-color--blue-grey	#607d8b
+.mdl-color--blue-grey	　　　　　#607d8b
 
 アクセントカラー
-.mdl-color--light-blue	#03a9f4
+.mdl-color--light-blue	　　　　　#03a9f4
